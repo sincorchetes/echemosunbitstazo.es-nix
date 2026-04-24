@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PostgreSQL data dirs de los ejemplos
+.pgdata/
+
+# devenv / direnv
+.devenv/
+.direnv/
+devenv.local.nix
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
