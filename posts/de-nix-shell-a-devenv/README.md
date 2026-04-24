@@ -25,12 +25,11 @@ app = FastAPI()
 
 @app.get("/")
 def read_root():
-    return {"message": "Hello from Nix-powered API!"}
+    return {"message": "¡Hola desde Echemos un bitstazo offline!"}
 ```
 
 ```text
 # requirements.txt
 fastapi
 uvicorn
-psycopg2
 ```
